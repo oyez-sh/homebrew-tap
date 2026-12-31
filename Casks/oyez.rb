@@ -7,8 +7,6 @@ cask "oyez" do
   desc "Native Mac workspace for running coding agents"
   homepage "https://oyez.sh/"
 
-  depends_on macos: ">= :catalina"
-
   app "oyez.app"
   binary "#{appdir}/oyez.app/Contents/MacOS/oyez"
 
