@@ -1,6 +1,6 @@
 cask "oyez" do
-  version "0.6.0"
-  sha256 "2b9ece8eb2f26bbc03814aea602ba88f23120670be616ef9657878e7d14aaa84"
+  version "0.7.0"
+  sha256 "59ed8ae451a03e57610164b02bbe441fabada802f2b4f1d0e0a1a8f4ecfe8b57"
 
   url "https://github.com/oyez-sh/oyez/releases/download/v#{version}/oyez.dmg"
   name "oyez"
